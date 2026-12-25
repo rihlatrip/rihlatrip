@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rilla — Voyages 100 % femmes sur mesure</title>
+<style>
+:root {
+--bg: #faf7f4;
+--surface: #ffffff;
+--ink: #1f1b18;
+--muted: #625852;
+--accent: #8c4a3e;
+--accent-soft: #f1e6e2;
+--border: #e6ddd6;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+margin: 0;
+font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+background: var(--bg);
+color: var(--ink);
+line-height: 1.6;
+}
+
+header {
+position: sticky;
+top: 0;
+background: rgba(250, 247, 244, 0.94);
+backdrop-filter: blur(8px);
+border-bottom: 1px solid var(--border);
+z-index: 10;
+}
+
+.nav {
+max-width: 1020px;
+margin: 0 auto;
+padding: 16px 24px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 16px;
+flex-wrap: wrap;
+}
+
+.brand {
+font-weight: 700;
+letter-spacing: 0.14em;
+text-transform: uppercase;
+font-size: 1.05rem;
+text-decoration: none;
+color: var(--ink);
+}
+
+nav a {
+color: var(--muted);
+text-decoration: none;
+margin-left: 18px;
+font-size: 0.95rem;
+}
+
+nav a:hover { color: var(--ink); }
+
+main {
+max-width: 1020px;
+margin: 0 auto;
+padding: 0 24px;
+}
+
+section {
+padding: 72px 0;
+border-bottom: 1px solid var(--border);
+}
+
+section:last-of-type { border-bottom: none; }
+
+.eyebrow {
+display: inline-block;
+background: var(--accent-soft);
+color: var(--accent);
+padding: 6px 12px;
+border-radius: 999px;
+font-size: 0.85rem;
+font-weight: 600;
+margin-bottom: 16px;
+}
+
+h1 {
+font-size: clamp(2.1rem, 4.5vw, 3.3rem);
+line-height: 1.15;
+margin: 0 0 18px;
+font-weight: 600;
+}
+
+h2 {
+font-size: clamp(1.5rem, 3vw, 2.1rem);
+margin: 0 0 14px;
+font-weight: 600;
+}
+
+.lead {
+font-size: 1.12rem;
+color: var(--muted);
+max-width: 680px;
+margin: 0 0 28px;
+}
+
+.btn {
+display: inline-block;
+background: var(--accent);
+color: #fff;
+text-decoration: none;
+padding: 14px 24px;
+border-radius: 8px;
+font-weight: 600;
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+gap: 20px;
+margin-top: 28px;
+}
+
+.card {
+background: var(--surface);
+border: 1px solid var(--border);
+border-radius: 12px;
+padding: 24px;
+}
+
+.card h3 {
+margin: 0 0 8px;
+font-size: 1.1rem;
+}
+
+.card p {
+margin: 0;
+color: var(--muted);
+}
+
+.faq-item {
+background: var(--surface);
+border: 1px solid var(--border);
+border-radius: 12px;
+padding: 20px 24px;
+margin-bottom: 14px;
+}
+
+.faq-item strong {
+display: block;
+margin-bottom: 6px;
+}
+
+.contact-box {
+background: var(--surface);
+border: 1px solid var(--border);
+border-radius: 12px;
+padding: 28px;
+}
+
+footer {
+max-width: 1020px;
+margin: 0 auto;
+padding: 36px 24px 56px;
+color: var(--muted);
+font-size: 0.9rem;
+border-top: 1px solid var(--border);
+}
+
+@media (max-width: 680px) {
+nav a { margin-left: 10px; font-size: 0.88rem; }
+section { padding: 52px 0; }
+}
+</style>
+</head>
+<body>
+<header>
+<div class="nav">
+<a class="brand" href="#accueil">Rilla</a>
+<nav aria-label="Navigation principale">
+<a href="#accueil">Accueil</a>
+<a href="#chine">Chine</a>
+<a href="#agence">L’agence</a>
+<a href="#faq">FAQ</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+<!-- 1. Accueil -->
+<section id="accueil">
+<span class="eyebrow">Agence de voyages 100 % femmes</span>
+<h1>Des voyages pensés entre femmes, avec exigence et sérénité.</h1>
+<p class="lead">
+Rilla conçoit et coordonne des itinéraires sur mesure en petit comité. Premier voyage pilote en préparation : la Chine.
+</p>
+<a class="btn" href="#contact">Demander le programme</a>
+
+<div class="grid">
+<div class="card">
+<h3>Cadre 100 % femmes</h3>
+<p>Un environnement bienveillant, discret et rassurant, pensé pour les voyageuses solos, duos ou petits groupes.</p>
+</div>
+<div class="card">
+<h3>Logistique soignée</h3>
+<p>Trajets, hébergements et étapes structurés à l’avance pour réduire la charge mentale sur place.</p>
+</div>
+<div class="card">
+<h3>Confidentialité</h3>
+<p>Respect strict de l’intimité des participantes et accompagnement humain avant et pendant le séjour.</p>
+</div>
+</div>
+</section>
+
+<!-- 2. Voyage en Chine -->
+<section id="chine">
+<span class="eyebrow">Voyage pilote</span>
+<h2>Découvrir la Chine autrement</h2>
+<p class="lead">
+Un itinéraire équilibré entre grands repères culturels, quartiers vivants, pauses culinaires et déplacements fluides.
+</p>
+<div class="grid">
+<div class="card">
+<h3>Format</h3>
+<p>Séjour en petit comité féminin — détails des dates et du nombre de places communiqués sur demande.</p>
+</div>
+<div class="card">
+<h3>Rythme</h3>
+<p>Alternance de visites guidées, temps libres choisis et transferts préparés en amont.</p>
+</div>
+<div class="card">
+<h3>Préparation</h3>
+<p>Repères pratiques (transports, connectivité, bagages, formalités) partagés avant le départ.</p>
+</div>
+</div>
+</section>
+
+<!-- 3. L'agence -->
+<section id="agence">
+<span class="eyebrow">L’agence</span>
+<h2>Une approche éditoriale et attentive</h2>
+<p class="lead">
+Rilla place la qualité du parcours, la clarté des informations et la tranquillité d’esprit au centre de chaque projet.
+</p>
+<div class="grid">
+<div class="card">
+<h3>1. Échange</h3>
+<p>Nous cadrons tes attentes, ton rythme et tes questions prioritaires.</p>
+</div>
+<div class="card">
+<h3>2. Conception</h3>
+<p>Nous affinons les étapes, hébergements et temps forts du séjour.</p>
+</div>
+<div class="card">
+<h3>3. Accompagnement</h3>
+<p>Tu reçois un dossier clair et un suivi attentif jusqu’au retour.</p>
+</div>
+</div>
+</section>
+
+<!-- 4. FAQ -->
+<section id="faq">
+<span class="eyebrow">FAQ</span>
+<h2>Questions fréquentes</h2>
+<div class="faq-item">
+<strong>Puis-je m’inscrire seule ?</strong>
+<p>Oui. Les voyages Rilla sont conçus pour accueillir aussi bien des voyageuses solos que des amies.</p>
+</div>
+<div class="faq-item">
+<strong>Y a-t-il un paiement direct sur le site ?</strong>
+<p>Non, cette première version est une vitrine de présentation : les échanges et modalités se font par contact direct.</p>
+</div>
+<div class="faq-item">
+<strong>Quand les prochaines destinations seront-elles annoncées ?</strong>
+<p>Après le lancement du voyage pilote en Chine, de nouveaux itinéraires seront ajoutés progressivement.</p>
+</div>
+</section>
+
+<!-- 5. Contact -->
+<section id="contact">
+<span class="eyebrow">Contact</span>
+<h2>Préparer un échange</h2>
+<div class="contact-box">
+<p class="lead" style="margin-bottom: 18px;">
+Pour recevoir les premières informations sur le voyage en Chine ou poser tes questions, écris-nous directement :
+</p>
+<p>
+<strong>E-mail :</strong>
+<a href="mailto:contact@ton-domaine.com">contact@ton-domaine.com</a>
+</p>
+<p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 0;">
+Remplace <code>contact@ton-domaine.com</code> par ton adresse liée au domaine dès qu’elle est active.
+</p>
+</div>
+</section>
+</main>
+
+<footer>
+<strong>Rilla</strong> — Agence de voyages 100 % femmes.<br />
+Structure : Amna Services LLC (mentions légales à compléter après validation de l’enregistrement).
+</footer>
+</body>
+</html>
